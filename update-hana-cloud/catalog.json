@@ -1221,10 +1221,18 @@
               "semantic": "OR",
               "conditions": [
                 {
-                  "semantic": "OR",
+                  "semantic": "AND",
                   "cases": [
                     {
                       "expression": "$(.execution.input.makeSnapshotBeforeUpdate)",
+                      "operator": "EQUALS",
+                      "semantic": "OR",
+                      "values": [
+                        "true"
+                      ]
+                    },
+                    {
+                      "expression": "$(if .DetermineVersion.output.message == \"\" then false else true end)",
                       "operator": "EQUALS",
                       "semantic": "OR",
                       "values": [
@@ -1809,10 +1817,18 @@
               "semantic": "OR",
               "conditions": [
                 {
-                  "semantic": "OR",
+                  "semantic": "AND",
                   "cases": [
                     {
                       "expression": "$(.execution.input.makeSnapshotBeforeUpdate)",
+                      "operator": "EQUALS",
+                      "semantic": "OR",
+                      "values": [
+                        "true"
+                      ]
+                    },
+                    {
+                      "expression": "$(if .DetermineVersion.output.message == \"\" then false else true end)",
                       "operator": "EQUALS",
                       "semantic": "OR",
                       "values": [
