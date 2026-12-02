@@ -23,7 +23,8 @@
               "region": "$(.execution.input.region)",
               "user": "$(.execution.input.user)",
               "includeParameters": "true",
-              "space": "$(.execution.input.space)"
+              "space": "$(.execution.input.space)",
+              "identityProvider": "$(.execution.input.identityProvider)"
             },
             "alias": "getSnapshot",
             "description": null,
@@ -218,7 +219,8 @@
               "region": "$(.execution.input.region)",
               "user": "$(.execution.input.user)",
               "includeParameters": "true",
-              "space": "$(.execution.input.space)"
+              "space": "$(.execution.input.space)",
+              "identityProvider": "$(.execution.input.identityProvider)"
             },
             "alias": "getCreatedSnapshot",
             "description": null,
