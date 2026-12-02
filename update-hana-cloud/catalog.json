@@ -5,6 +5,7 @@
   "description": "Source: https://github.com/SAP-samples/automation-pilot-examples",
   "owner": "<<<TENANT_ID>>>",
   "tags": {},
+  "documentationUrl": "https://github.com/SAP-samples/automation-pilot-examples",
   "inputs": [],
   "commands": [
     {
